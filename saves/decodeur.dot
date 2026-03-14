@@ -1,0 +1,80 @@
+digraph G{
+	10  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	10 -> 37
+	5  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	5 -> 38
+	0  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	0 -> 39
+	15  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	15 -> 10
+	15 -> 5
+	15 -> 31
+	16  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	16 -> 10
+	16 -> 0
+	16 -> 35
+	18  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	18 -> 5
+	18 -> 0
+	18 -> 42
+	19  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	19 -> 0
+	19 -> 10
+	19 -> 5
+	19 -> 46
+	20  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	20 -> 15
+	21  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	21 -> 16
+	22  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	22 -> 18
+	23  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	23 -> 19
+	28  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	28 -> 10
+	29  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	29 -> 5
+	30  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	30 -> 0
+	31  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	31 -> 32
+	32  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	33  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	33 -> 31
+	34  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	34 -> 33
+	35  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	35 -> 36
+	36  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	40  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	40 -> 35
+	41  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	41 -> 40
+	42  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	42 -> 43
+	43  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	44  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	44 -> 42
+	45  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	45 -> 44
+	46  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	46 -> 48
+	48  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	47  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	47 -> 46
+	37  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	37 -> 33
+	37 -> 40
+	37 -> 45
+	37 -> 47
+	38  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	38 -> 41
+	38 -> 44
+	38 -> 33
+	38 -> 47
+	39  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	39 -> 34
+	39 -> 40
+	39 -> 44
+	39 -> 47
+}

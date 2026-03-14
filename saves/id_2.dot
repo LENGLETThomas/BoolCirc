@@ -1,0 +1,14 @@
+digraph G{
+	61  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	65  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	72  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	77  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	105  [label = "1", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	105 -> 61
+	163  [label = "1", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	163 -> 65
+	236  [label = "1", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	236 -> 72
+	239  [label = "1", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	239 -> 77
+}

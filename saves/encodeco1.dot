@@ -1,0 +1,99 @@
+digraph G{
+	39  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	39 -> 66
+	34  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	34 -> 67
+	29  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	29 -> 68
+	44  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	44 -> 39
+	44 -> 34
+	44 -> 60
+	45  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	45 -> 39
+	45 -> 29
+	45 -> 64
+	47  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	47 -> 34
+	47 -> 29
+	47 -> 71
+	48  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	48 -> 29
+	48 -> 39
+	48 -> 34
+	48 -> 75
+	60  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	60 -> 61
+	61  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	62  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	62 -> 60
+	63  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	63 -> 62
+	64  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	64 -> 65
+	65  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	69  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	69 -> 64
+	70  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	70 -> 69
+	71  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	71 -> 72
+	72  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	73  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	73 -> 71
+	74  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	74 -> 73
+	75  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	75 -> 77
+	77  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	76  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	76 -> 75
+	66  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	66 -> 62
+	66 -> 69
+	66 -> 74
+	66 -> 76
+	67  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	67 -> 70
+	67 -> 73
+	67 -> 62
+	67 -> 76
+	68  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	68 -> 63
+	68 -> 69
+	68 -> 73
+	68 -> 76
+	10  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	10 -> 44
+	5  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	5 -> 45
+	0  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	0 -> 47
+	15  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	15 -> 10
+	15 -> 5
+	15 -> 24
+	16  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	16 -> 10
+	16 -> 0
+	16 -> 48
+	18  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	18 -> 5
+	18 -> 0
+	18 -> 39
+	19  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	19 -> 0
+	19 -> 10
+	19 -> 5
+	19 -> 34
+	20  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	20 -> 15
+	21  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	21 -> 16
+	22  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	22 -> 18
+	23  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	23 -> 19
+	24  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	24 -> 29
+}

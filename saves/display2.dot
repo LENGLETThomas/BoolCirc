@@ -1,0 +1,31 @@
+digraph G{
+	7  [label = "|", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	7 -> 8
+	8  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	9  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	9 -> 7
+	11  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	11 -> 9
+	14  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	14 -> 7
+	16  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	16 -> 14
+	0  [label = "|", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	0 -> 1
+	1  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	2  [label = "&", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	2 -> 0
+	4  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	4 -> 2
+	18  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	18 -> 9
+	18 -> 2
+	19  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	19 -> 14
+	19 -> 11
+	19 -> 4
+	20  [label = "", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	20 -> 16
+	20 -> 11
+	20 -> 0
+}

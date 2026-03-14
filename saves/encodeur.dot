@@ -1,0 +1,44 @@
+digraph G{
+	10  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	10 -> 11
+	11  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	11 -> 28
+	5  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	5 -> 6
+	6  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	0  [label = "^", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	0 -> 1
+	1  [label = "~", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	1 -> 29
+	15  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	15 -> 10
+	15 -> 5
+	15 -> 24
+	16  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	16 -> 10
+	16 -> 0
+	16 -> 25
+	18  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	18 -> 5
+	18 -> 0
+	18 -> 26
+	19  [label = "", style=filled, input=False, output=False, shape=square,fillcolor=white]; 
+	19 -> 0
+	19 -> 10
+	19 -> 5
+	19 -> 27
+	20  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	20 -> 15
+	21  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	21 -> 16
+	22  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	22 -> 18
+	23  [label = "1", style=filled, input=True, output=False, shape=diamond,fillcolor=grey]; 
+	23 -> 19
+	24  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	25  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	26  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	27  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	28  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+	29  [label = "", style=filled, input=False, output=True, shape=diamond,fillcolor=grey]; 
+}
